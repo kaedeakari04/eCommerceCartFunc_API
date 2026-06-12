@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.9" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="eCommerceCartFunc_AppService_">
+      <HintPath>..\eCommerceCartFunc\eCommerceCartFunc_AppService_\bin\Debug\net10.0\eCommerceCartFunc_AppService_.dll</HintPath>
+    </Reference>
+    <Reference Include="eCommerceCartFunc_DataService_">
+      <HintPath>..\eCommerceCartFunc\eCommerceCartFunc_AppService_\bin\Debug\net10.0\eCommerceCartFunc_DataService_.dll</HintPath>
+    </Reference>
+    <Reference Include="eCommerceCartFunc_Models_">
+      <HintPath>..\eCommerceCartFunc\eCommerceCartFunc_AppService_\bin\Debug\net10.0\eCommerceCartFunc_Models_.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
